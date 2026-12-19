@@ -466,7 +466,7 @@
       <div id="rsvp-backdrop" class="absolute inset-0 bg-[#1A1A1A]/60"></div>
 
       <div
-        class="relative max-h-[90svh] w-full max-w-lg overflow-y-auto bg-[#FDFDFD] p-6 font-['Tenor_Sans'] font-light tracking-wide text-[#1A1A1A] shadow-xl sm:p-8"
+        class="relative max-h-[90svh] w-full max-w-lg overflow-y-auto overscroll-contain bg-[#FDFDFD] p-6 font-['Tenor_Sans'] font-light tracking-wide text-[#1A1A1A] shadow-xl sm:p-8"
       >
         <button
           id="rsvp-close"
@@ -494,7 +494,7 @@
               name="name"
               type="text"
               required
-              class="w-full border border-[#1A1A1A]/40 bg-transparent px-3 py-2 text-sm focus:border-[#1A1A1A] focus:outline-none sm:text-base"
+              class="w-full border border-[#1A1A1A]/40 bg-transparent px-3 py-2 text-base focus:border-[#1A1A1A] focus:outline-none"
             />
           </div>
 
@@ -509,7 +509,7 @@
               name="email"
               type="email"
               required
-              class="w-full border border-[#1A1A1A]/40 bg-transparent px-3 py-2 text-sm focus:border-[#1A1A1A] focus:outline-none sm:text-base"
+              class="w-full border border-[#1A1A1A]/40 bg-transparent px-3 py-2 text-base focus:border-[#1A1A1A] focus:outline-none"
             />
           </div>
 
@@ -592,7 +592,7 @@
                 type="number"
                 min="1"
                 max="2"
-                class="w-full border border-[#1A1A1A]/40 bg-transparent px-3 py-2 text-sm focus:border-[#1A1A1A] focus:outline-none sm:text-base"
+                class="w-full border border-[#1A1A1A]/40 bg-transparent px-3 py-2 text-base focus:border-[#1A1A1A] focus:outline-none"
               />
             </div>
 
@@ -608,7 +608,7 @@
                 type="number"
                 min="0"
                 max="12"
-                class="w-full border border-[#1A1A1A]/40 bg-transparent px-3 py-2 text-sm focus:border-[#1A1A1A] focus:outline-none sm:text-base"
+                class="w-full border border-[#1A1A1A]/40 bg-transparent px-3 py-2 text-base focus:border-[#1A1A1A] focus:outline-none"
               />
             </div>
           </div>
@@ -623,7 +623,7 @@
               id="rsvp-notes"
               name="notes"
               rows="1"
-              class="w-full border border-[#1A1A1A]/40 bg-transparent px-3 py-2 text-sm focus:border-[#1A1A1A] focus:outline-none sm:text-base"
+              class="w-full border border-[#1A1A1A]/40 bg-transparent px-3 py-2 text-base focus:border-[#1A1A1A] focus:outline-none"
             ></textarea>
           </div>
 
@@ -725,6 +725,7 @@
       const submitStatus = document.createElement("p");
       submitStatus.className = "text-sm pb-1";
       submitStatus.setAttribute("role", "status");
+      submitStatus.hidden = true;
       rsvpForm.insertBefore(submitStatus, submitButton);
 
       rsvpForm.addEventListener("submit", async (event) => {
@@ -745,6 +746,7 @@
 
         submitButton.disabled = true;
         submitStatus.textContent = "Sending your response…";
+        submitStatus.hidden = false;
 
         try {
           const response = await fetch(
