@@ -44,9 +44,9 @@
     />
     <script src="https://cdn.tailwindcss.com"></script>
   </head>
-  <body class="min-h-screen bg-[#F8F6EE] text-[#501F0C]">
+  <body class="min-h-screen bg-[#FDFDFD] text-[#1A1A1A]">
     <div class="flex min-h-screen flex-col sm:block">
-      <main class="relative h-[90svh] w-screen overflow-hidden sm:h-screen">
+      <main class="relative h-[80svh] w-screen overflow-hidden sm:h-screen">
         <div
           class="absolute inset-0 block bg-[center_bottom] bg-cover bg-no-repeat sm:hidden"
           style="background-image: url(&quot;mobile_background.png&quot;)"
@@ -54,21 +54,21 @@
         ></div>
 
         <div
-          class="absolute inset-0 hidden bg-left-bottom bg-cover bg-no-repeat sm:block"
+          class="absolute inset-0 hidden bg-[center_bottom] bg-cover bg-no-repeat sm:block min-[1075px]:hidden"
+          style="background-image: url(&quot;tablet_background.png&quot;)"
+          aria-hidden="true"
+        ></div>
+
+        <div
+          class="absolute inset-0 hidden bg-right-bottom bg-cover bg-no-repeat min-[1075px]:block"
           style="background-image: url(&quot;background.png&quot;)"
           aria-hidden="true"
         ></div>
 
-        <h1
-          class="absolute top-4 left-1/2 -translate-x-1/2 text-center font-['Tenor_Sans'] text-[clamp(1.5rem,6vw,2.4375rem)] tracking-[0.08em] text-white sm:hidden"
-        >
-          03.20.27
-        </h1>
-
         <img
           src="signature.png"
           alt="Signature"
-          class="absolute left-1/2 bottom-6 w-[clamp(150px,15vw,240px)] max-w-none -translate-x-1/2 select-none sm:bottom-10 sm:left-10 sm:w-[clamp(200px,20vw,320px)] sm:translate-x-0"
+          class="absolute left-1/2 bottom-6 w-[clamp(150px,15vw,240px)] max-w-none -translate-x-1/2 select-none sm:top-[50px] sm:bottom-auto sm:w-[clamp(300px,30vw,480px)] min-[1075px]:top-auto min-[1075px]:bottom-10 min-[1075px]:left-10 min-[1075px]:w-[clamp(200px,20vw,320px)] min-[1075px]:translate-x-0"
         />
       </main>
 
@@ -83,81 +83,91 @@
             >
           </p>
 
-          <h2 class="text-left text-xl md:text-3xl sm:text-center">
-            Tentative Schedule
-          </h2>
+          <h2 class="text-left text-xl md:text-3xl sm:text-center">Schedule</h2>
 
           <div class="space-y-6 sm:space-y-10">
-            <article
-              class="grid gap-1 sm:grid-cols-[140px_1fr] sm:gap-x-4 sm:gap-y-1"
-            >
+            <article class="grid gap-1 sm:grid-cols-[140px_1fr] sm:gap-x-4">
               <p class="text-sm uppercase tracking-[0.12em] sm:text-base">
-                Friday, 03.19.27
+                Friday<span class="sm:hidden">,</span> 03.19.27
+                <span class="sm:hidden">|</span>
+                <span class="sm:block">5:00PM</span>
               </p>
-              <p class="text-base sm:text-lg">Nuptial Mass</p>
-              <p class="text-sm leading-relaxed sm:col-start-2 sm:text-base">
-                Catholic Marriage at Blessed Francis Xavier Seelos Church
-              </p>
-              <p class="text-xs sm:col-start-2 sm:text-sm">
-                3037 Dauphine Street, New Orleans, LA 70117
-              </p>
+              <div class="space-y-1">
+                <p class="text-base sm:text-lg">Nuptial Mass</p>
+                <p class="text-sm leading-relaxed sm:text-base">
+                  Catholic Marriage at Blessed Francis Xavier Seelos Church
+                </p>
+                <p class="text-xs sm:text-sm">
+                  3037 Dauphine Street, New Orleans, LA 70117
+                </p>
+              </div>
             </article>
 
-            <article
-              class="grid gap-1 sm:grid-cols-[140px_1fr] sm:gap-x-4 sm:gap-y-1"
-            >
+            <article class="grid gap-1 sm:grid-cols-[140px_1fr] sm:gap-x-4">
               <p class="text-sm uppercase tracking-[0.12em] sm:text-base">
-                Friday, 03.19.27
+                Friday<span class="sm:hidden">,</span> 03.19.27
+                <span class="sm:hidden">|</span>
+                <span class="sm:block">6:30PM</span>
               </p>
-              <p class="text-base sm:text-lg">Welcome Party</p>
-              <p class="text-sm leading-relaxed sm:col-start-2 sm:text-base">
-                Beer and Oysters at Parleaux Beer Lab
-              </p>
-              <p class="text-xs sm:col-start-2 sm:text-sm">
-                634 Lesseps Street, New Orleans, LA 70117
-              </p>
+              <div class="space-y-1">
+                <p class="text-base sm:text-lg">Welcome Party</p>
+                <p class="text-sm leading-relaxed sm:text-base">
+                  Beer and Oysters at Parleaux Beer Lab
+                </p>
+                <p class="text-xs sm:text-sm">
+                  634 Lesseps Street, New Orleans, LA 70117
+                </p>
+              </div>
             </article>
 
-            <article
-              class="grid gap-1 sm:grid-cols-[140px_1fr] sm:gap-x-4 sm:gap-y-1"
-            >
+            <article class="grid gap-1 sm:grid-cols-[140px_1fr] sm:gap-x-4">
               <p class="text-sm uppercase tracking-[0.12em] sm:text-base">
-                Saturday, 03.20.27
+                Saturday<span class="sm:hidden">,</span> 03.20.27
+                <span class="sm:hidden">|</span>
+                <span class="sm:block">6:00PM</span>
               </p>
-              <p class="text-base sm:text-lg">Wedding Celebration</p>
-              <p class="text-sm leading-relaxed sm:col-start-2 sm:text-base">
-                Rooftop Festivity, Second Line Parade, Dinner, and Live Band at
-                Capulet
-              </p>
-              <p class="text-xs sm:col-start-2 sm:text-sm">
-                3014 Dauphine Street, New Orleans, LA 70117
-              </p>
+              <div class="space-y-1">
+                <p class="text-base sm:text-lg">Wedding Celebration</p>
+                <p class="text-sm leading-relaxed sm:text-base">
+                  Rooftop Festivity, Second Line Parade, Dinner, and Live Band
+                  at Capulet
+                </p>
+                <p class="text-xs sm:text-sm">
+                  3014 Dauphine Street, New Orleans, LA 70117
+                </p>
+              </div>
             </article>
 
-            <article
-              class="grid gap-1 sm:grid-cols-[140px_1fr] sm:gap-x-4 sm:gap-y-1"
-            >
+            <article class="grid gap-1 sm:grid-cols-[140px_1fr] sm:gap-x-4">
               <p class="text-sm uppercase tracking-[0.12em] sm:text-base">
-                Sunday, 03.21.27
+                Sunday<span class="sm:hidden">,</span> 03.21.27
+                <span class="sm:hidden">|</span>
+                <span class="sm:block">10:00AM</span>
               </p>
-              <p class="text-base sm:text-lg">Farewell Brunch</p>
-              <p class="text-sm leading-relaxed sm:col-start-2 sm:text-base">
-                Muffulettas and Pastries at Joe & Julia's Home
-              </p>
-              <p class="text-xs sm:col-start-2 sm:text-sm">
-                819 Gallier Street, New Orleans, LA 70117
-              </p>
+              <div class="space-y-1">
+                <p class="text-base sm:text-lg">Farewell Brunch</p>
+                <p class="text-sm leading-relaxed sm:text-base">
+                  Muffulettas and Pastries at Joe & Julia's Home
+                </p>
+                <p class="text-xs sm:text-sm">
+                  819 Gallier Street, New Orleans, LA 70117
+                </p>
+              </div>
             </article>
           </div>
 
-          <p
-            class="text-left text-base sm:text-center md:text-base md:text-left"
-          >
-            Formal invite<span class="hidden sm:inline"
-              >, with confirmed schedule,</span
+          <div class="space-y-4 text-left sm:text-center md:text-left">
+            <p class="text-base pb-2">Please RSVP by February 14, 2027.</p>
+            <button
+              id="rsvp-open"
+              type="button"
+              aria-haspopup="dialog"
+              aria-controls="rsvp-modal"
+              class="bg-[#1A1A1A] px-8 py-3 text-base uppercase tracking-[0.12em] text-[#FDFDFD]"
             >
-            to follow.
-          </p>
+              Click to RSVP
+            </button>
+          </div>
         </div>
       </div>
 
@@ -165,27 +175,33 @@
         class="min-h-[25svh] px-6 pb-8 font-['Tenor_Sans'] font-light tracking-wide"
       >
         <div class="mx-auto w-full max-w-4xl space-y-8">
-          <div class="grid grid-cols-2 gap-2 sm:grid-cols-4 pt-2 pb-1">
+          <div class="grid grid-cols-2 gap-2 pt-2 pb-1 sm:grid-cols-4">
             <img
-              src="photo_grid/new__0000_2019.jpg"
-              alt="Wedding photo"
-              class="w-full h-auto"
+              src="brine.jpg"
+              alt="Joe and Julia walking together outside Bar Brine"
+              class="aspect-square w-full object-cover"
             />
             <img
-              src="photo_grid/new__0001_2020.jpg"
-              alt="Wedding photo"
-              class="w-full h-auto"
+              src="pinball.jpg"
+              alt="Joe and Julia playing pinball together"
+              class="aspect-square w-full object-cover"
             />
             <img
-              src="photo_grid/new__0002_2021.jpg"
-              alt="Wedding photo"
-              class="w-full h-auto"
+              src="kiss.jpg"
+              alt="Joe and Julia kissing"
+              class="order-last aspect-square w-full object-cover sm:order-none"
             />
-            <img
-              src="photo_grid/new__0003_2022.jpg"
-              alt="Wedding photo"
-              class="w-full h-auto"
-            />
+            <picture>
+              <source
+                media="(min-width: 640px)"
+                srcset="mobile_background.png"
+              />
+              <img
+                src="tablet_background.png"
+                alt="Joe and Julia together at Bud Rip's"
+                class="aspect-square w-full object-cover object-top"
+              />
+            </picture>
           </div>
 
           <div class="space-y-3">
@@ -202,25 +218,10 @@
             </p>
           </div>
 
-          <div class="grid grid-cols-2 gap-2 sm:grid-cols-4 pt-1 pb-1 md:pb-2">
+          <div class="pt-1 pb-1 md:pb-2">
             <img
-              src="photo_grid/new__0004_2023.jpg"
-              alt="Wedding photo"
-              class="w-full h-auto"
-            />
-            <img
-              src="photo_grid/new__0005_2024.jpg"
-              alt="Wedding photo"
-              class="w-full h-auto"
-            />
-            <img
-              src="photo_grid/new__0006_2025.jpg"
-              alt="Wedding photo"
-              class="w-full h-auto"
-            />
-            <img
-              src="photo_grid/new__0007_2026.jpg"
-              alt="Wedding photo"
+              src="rain.jpg"
+              alt="Joe and Julia walking together under umbrellas in the rain"
               class="w-full h-auto"
             />
           </div>
@@ -433,25 +434,211 @@
             </details>
           </div>
 
-          <p class="text-sm leading-relaxed sm:text-base pb-4">
+          <p class="text-sm leading-relaxed sm:text-base pb-2">
             If you have any other questions, please do not hesitate to ask us!
           </p>
         </div>
       </div>
 
       <footer
-        class="flex min-h-[10svh] items-center justify-center bg-[center_bottom] bg-cover bg-no-repeat px-6 py-4 text-center text-[#F8F6EE]"
-        style="background-image: url(&quot;footer.png&quot;)"
+        class="flex min-h-[max(10svh,15.48vw)] items-center justify-center bg-right-bottom bg-cover bg-no-repeat px-6 py-4 text-center text-[#F8F6EE]"
+        style="background-image: url(&quot;footer.jpg&quot;)"
       >
-        <div class="space-y-1">
+        <div class="space-y-1 bg-[#1A1A1A] px-4 py-2">
           <p class="text-base leading-tight sm:text-lg">
             with love, joe & julia
           </p>
           <p class="text-[10px] leading-tight sm:text-xs">
-            Copyright <span id="copyright-year"></span>
+            copyright <span id="copyright-year"></span>
           </p>
         </div>
       </footer>
+    </div>
+
+    <!-- RSVP modal (opened via ?rsvp URL parameter) -->
+    <div
+      id="rsvp-modal"
+      class="fixed inset-0 z-50 hidden items-center justify-center px-4"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="rsvp-title"
+    >
+      <div id="rsvp-backdrop" class="absolute inset-0 bg-[#1A1A1A]/60"></div>
+
+      <div
+        class="relative max-h-[90svh] w-full max-w-lg overflow-y-auto bg-[#FDFDFD] p-6 font-['Tenor_Sans'] font-light tracking-wide text-[#1A1A1A] shadow-xl sm:p-8"
+      >
+        <button
+          id="rsvp-close"
+          type="button"
+          aria-label="Close RSVP form"
+          class="absolute top-3 right-4 text-2xl leading-none"
+        >
+          &times;
+        </button>
+
+        <h2 id="rsvp-title" class="pb-1 text-xl sm:text-2xl">RSVP</h2>
+        <p id="rsvp-deadline" class="pb-4 text-sm leading-relaxed sm:text-base">
+          Please submit your response by 02.14.27.
+        </p>
+
+        <form id="rsvp-form" class="space-y-4">
+          <div class="space-y-1">
+            <label
+              for="rsvp-name"
+              class="block text-sm uppercase tracking-[0.12em]"
+              >Name</label
+            >
+            <input
+              id="rsvp-name"
+              name="name"
+              type="text"
+              required
+              class="w-full border border-[#1A1A1A]/40 bg-transparent px-3 py-2 text-sm focus:border-[#1A1A1A] focus:outline-none sm:text-base"
+            />
+          </div>
+
+          <div class="space-y-1">
+            <label
+              for="rsvp-email"
+              class="block text-sm uppercase tracking-[0.12em]"
+              >Email</label
+            >
+            <input
+              id="rsvp-email"
+              name="email"
+              type="email"
+              required
+              class="w-full border border-[#1A1A1A]/40 bg-transparent px-3 py-2 text-sm focus:border-[#1A1A1A] focus:outline-none sm:text-base"
+            />
+          </div>
+
+          <fieldset class="space-y-1">
+            <legend class="text-sm uppercase tracking-[0.12em]">
+              Will you be joining us?
+            </legend>
+            <label class="flex items-center gap-2 text-sm sm:text-base">
+              <input
+                type="radio"
+                name="attending"
+                value="yes"
+                required
+                class="accent-[#1A1A1A]"
+              />
+              Joyfully accepts
+            </label>
+            <label class="flex items-center gap-2 text-sm sm:text-base">
+              <input
+                type="radio"
+                name="attending"
+                value="no"
+                required
+                class="accent-[#1A1A1A]"
+              />
+              Regretfully declines
+            </label>
+          </fieldset>
+
+          <fieldset class="space-y-1">
+            <legend class="text-sm uppercase tracking-[0.12em]">Events</legend>
+            <label class="flex items-center gap-2 text-sm sm:text-base">
+              <input
+                type="checkbox"
+                name="events"
+                value="nuptial-mass"
+                class="accent-[#1A1A1A]"
+              />
+              Nuptial Mass (Friday)
+            </label>
+            <label class="flex items-center gap-2 text-sm sm:text-base">
+              <input
+                type="checkbox"
+                name="events"
+                value="welcome-party"
+                class="accent-[#1A1A1A]"
+              />
+              Welcome Party (Friday)
+            </label>
+            <label class="flex items-center gap-2 text-sm sm:text-base">
+              <input
+                type="checkbox"
+                name="events"
+                value="wedding-celebration"
+                class="accent-[#1A1A1A]"
+              />
+              Wedding Celebration (Saturday)
+            </label>
+            <label class="flex items-center gap-2 text-sm sm:text-base">
+              <input
+                type="checkbox"
+                name="events"
+                value="farewell-brunch"
+                class="accent-[#1A1A1A]"
+              />
+              Farewell Brunch (Sunday)
+            </label>
+          </fieldset>
+
+          <div class="grid grid-cols-2 gap-4">
+            <div class="space-y-1">
+              <label
+                for="rsvp-guests"
+                class="block text-sm uppercase tracking-[0.12em]"
+                >Adults</label
+              >
+              <input
+                id="rsvp-guests"
+                name="guests"
+                type="number"
+                min="1"
+                max="2"
+                class="w-full border border-[#1A1A1A]/40 bg-transparent px-3 py-2 text-sm focus:border-[#1A1A1A] focus:outline-none sm:text-base"
+              />
+            </div>
+
+            <div class="space-y-1">
+              <label
+                for="rsvp-children"
+                class="block text-sm uppercase tracking-[0.12em]"
+                >Children</label
+              >
+              <input
+                id="rsvp-children"
+                name="children"
+                type="number"
+                min="0"
+                max="12"
+                class="w-full border border-[#1A1A1A]/40 bg-transparent px-3 py-2 text-sm focus:border-[#1A1A1A] focus:outline-none sm:text-base"
+              />
+            </div>
+          </div>
+
+          <div class="space-y-1">
+            <label
+              for="rsvp-notes"
+              class="block text-sm uppercase tracking-[0.12em]"
+              >Dietary restrictions or notes</label
+            >
+            <textarea
+              id="rsvp-notes"
+              name="notes"
+              rows="1"
+              class="w-full border border-[#1A1A1A]/40 bg-transparent px-3 py-2 text-sm focus:border-[#1A1A1A] focus:outline-none sm:text-base"
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="bg-[#1A1A1A] px-6 py-2 text-sm uppercase tracking-[0.12em] text-[#FDFDFD]"
+          >
+            Send RSVP
+          </button>
+        </form>
+
+        <p id="rsvp-thanks" class="hidden pt-2 text-sm sm:text-base">
+          Thank you for your response!
+        </p>
+      </div>
     </div>
 
     <script>
@@ -459,6 +646,130 @@
       if (copyrightYear) {
         copyrightYear.textContent = String(new Date().getFullYear());
       }
+
+      const rsvpModal = document.getElementById("rsvp-modal");
+      const rsvpOpen = document.getElementById("rsvp-open");
+      const rsvpBackdrop = document.getElementById("rsvp-backdrop");
+      const rsvpClose = document.getElementById("rsvp-close");
+      const rsvpForm = document.getElementById("rsvp-form");
+      const rsvpThanks = document.getElementById("rsvp-thanks");
+      const rsvpDeadline = document.getElementById("rsvp-deadline");
+      const rsvpAdults = document.getElementById("rsvp-guests");
+      const rsvpChildren = document.getElementById("rsvp-children");
+      const rsvpEvents = rsvpForm.querySelectorAll('input[name="events"]');
+      let rsvpReturnFocus = null;
+
+      function updatePartyRequirements() {
+        const attending = rsvpForm.querySelector(
+          'input[name="attending"]:checked',
+        );
+        const required = attending?.value === "yes";
+        rsvpAdults.required = required;
+        rsvpChildren.required = required;
+        const eventSelected = Array.from(rsvpEvents).some(
+          (event) => event.checked,
+        );
+        rsvpEvents[0].setCustomValidity(
+          required && !eventSelected ? "Please select at least one event." : "",
+        );
+      }
+
+      rsvpForm.addEventListener("change", (event) => {
+        if (
+          event.target.name === "attending" ||
+          event.target.name === "events"
+        ) {
+          updatePartyRequirements();
+        }
+      });
+      updatePartyRequirements();
+
+      function openRsvpModal() {
+        rsvpReturnFocus = document.activeElement;
+        rsvpModal.classList.remove("hidden");
+        rsvpModal.classList.add("flex");
+        document.body.classList.add("overflow-hidden");
+        const firstField = rsvpModal.querySelector("input");
+        if (firstField) {
+          firstField.focus();
+        }
+      }
+
+      function closeRsvpModal() {
+        rsvpModal.classList.add("hidden");
+        rsvpModal.classList.remove("flex");
+        document.body.classList.remove("overflow-hidden");
+        // Remove the parameter so refreshing doesn't reopen the modal.
+        const url = new URL(window.location.href);
+        url.searchParams.delete("rsvp");
+        window.history.replaceState({}, "", url);
+        if (rsvpReturnFocus && rsvpReturnFocus !== document.body) {
+          rsvpReturnFocus.focus();
+        }
+      }
+
+      if (new URLSearchParams(window.location.search).has("rsvp")) {
+        openRsvpModal();
+      }
+
+      rsvpOpen.addEventListener("click", openRsvpModal);
+      rsvpClose.addEventListener("click", closeRsvpModal);
+      rsvpBackdrop.addEventListener("click", closeRsvpModal);
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && !rsvpModal.classList.contains("hidden")) {
+          closeRsvpModal();
+        }
+      });
+
+      const submitButton = rsvpForm.querySelector('button[type="submit"]');
+      const submitStatus = document.createElement("p");
+      submitStatus.className = "text-sm pb-1";
+      submitStatus.setAttribute("role", "status");
+      rsvpForm.insertBefore(submitStatus, submitButton);
+
+      rsvpForm.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        if (submitButton.disabled) return;
+
+        const formData = new FormData(rsvpForm);
+        const attending = formData.get("attending");
+        const responseData = {
+          name: formData.get("name"),
+          email: formData.get("email"),
+          attending,
+          events: attending === "yes" ? formData.getAll("events") : [],
+          guests: attending === "yes" ? rsvpAdults.valueAsNumber : 0,
+          children: attending === "yes" ? rsvpChildren.valueAsNumber : 0,
+          notes: formData.get("notes"),
+        };
+
+        submitButton.disabled = true;
+        submitStatus.textContent = "Sending your response…";
+
+        try {
+          const response = await fetch(
+            "https://joe-and-julia-marriage-rsvp-141473652640.us-central1.run.app",
+            {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(responseData),
+            },
+          );
+
+          if (!response.ok) {
+            throw new Error("RSVP submission failed");
+          }
+
+          rsvpForm.classList.add("hidden");
+          rsvpDeadline.classList.add("hidden");
+          rsvpThanks.classList.remove("hidden");
+        } catch {
+          submitStatus.textContent =
+            "Your response could not be confirmed. Please try again or contact us.";
+        } finally {
+          submitButton.disabled = false;
+        }
+      });
     </script>
 
     <!--
